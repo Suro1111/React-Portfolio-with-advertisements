@@ -1,0 +1,104 @@
+@import url("https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Nunito", sans-serif;
+}
+
+body.dark {
+  background-color: blue;
+}
+
+.container {
+  max-width: 1220px;
+  margin: auto;
+}
+
+img {
+  max-width: 100%;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.active {
+  color: red;
+}
+
+header,
+main,
+footer {
+  padding: 20px;
+}
+
+.btn-grad {
+  background-image: linear-gradient(to right, #da22ff 0%, #9733ee 51%, #da22ff 100%);
+}
+
+.btn-grad {
+  padding: 15px;
+  text-align: center;
+  text-transform: uppercase;
+  transition: 0.5s;
+  background-size: 200% auto;
+  color: white;
+  box-shadow: 0 0 20px #eee;
+  border-radius: 10px;
+  cursor: pointer;
+  display: inline-block;
+  margin: 20px 0;
+}
+
+.btn-grad:hover {
+  background-position: right center; /* change the direction of the change here */
+  color: #fff;
+  text-decoration: none;
+}
+
+.block {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  translate: -50% -50%;
+  background-color: #fff;
+  z-index: 9999;
+  max-width: 500px;
+  width: 100%;
+  box-shadow: 0 0 5px #cecaca;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: unset;
+  flex-wrap: nowrap;
+  text-align: unset;
+  gap: 10px;
+  padding: 15px;
+  margin: 0;
+  border-radius: 15px;
+  transition: 0.5s;
+}
+@media all and (max-width: 768px) {
+  .block {
+    max-width: 88%;
+  }
+}
+.block i {
+  cursor: pointer;
+  align-self: flex-end;
+}
+.block img {
+  border-radius: 15px;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+
+.block.closen {
+  top: -200%;
+}/*# sourceMappingURL=PortfolioModal.module.css.map */
